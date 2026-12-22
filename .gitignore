@@ -1,0 +1,8 @@
+# Large raw dataset - keep local only
+all-data.csv
+FinancialPhraseBank/
+
+# Python / Jupyter junk
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
